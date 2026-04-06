@@ -1,0 +1,93 @@
+# ----------------------
+# OS Files
+# ----------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------
+# Environment Variables
+# ----------------------
+.env
+.env.*
+!.env.example
+
+# ----------------------
+# Logs
+# ----------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ----------------------
+# Dependencies
+# ----------------------
+node_modules/
+venv/
+__pycache__/
+
+# ----------------------
+# Build / Output
+# ----------------------
+dist/
+build/
+out/
+
+# ----------------------
+# Python
+# ----------------------
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ----------------------
+# Virtual Environments
+# ----------------------
+env/
+ENV/
+.venv/
+
+# ----------------------
+# IDE / Editor
+# ----------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----------------------
+# Database
+# ----------------------
+*.sqlite3
+*.db
+
+# ----------------------
+# Coverage Reports
+# ----------------------
+coverage/
+*.coverage
+
+# ----------------------
+# Temporary Files
+# ----------------------
+tmp/
+temp/
+
+# ----------------------
+# Secrets & Keys
+# ----------------------
+*.pem
+*.key
+*.crt
+
+# ----------------------
+# Mac / Linux Trash
+# ----------------------
+.Trashes
+
+node_modules/
+.env
+public/js/bundle.js
+public/js/bundle.js.map
